@@ -1,0 +1,206 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5fb;
+    color: #26364a;
+    line-height: 1.6;
+}
+
+/* Header */
+
+.header {
+    background: #ffffff;
+    padding: 22px 7%;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.header h1 {
+    color: #2563eb;
+    font-size: 30px;
+    margin-bottom: 3px;
+}
+
+.header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.main-card {
+    background: #ffffff;
+    padding: 42px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.main-card h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 22px;
+    font-size: 17px;
+}
+
+/* Textarea */
+
+textarea {
+    width: 100%;
+    min-height: 210px;
+    padding: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    outline: none;
+    margin-bottom: 22px;
+}
+
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Results */
+
+#result {
+    margin-top: 30px;
+    overflow-wrap: anywhere;
+}
+
+.analysis-section,
+.brief-section {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.analysis-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+}
+
+.brief-section {
+    background: #f8fafc;
+    border: 1px solid #dbeafe;
+}
+
+.analysis-section h2,
+.brief-section h2 {
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+.analysis-section h3,
+.brief-section h3 {
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.analysis-section ul,
+.brief-section ul {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+.brief-section h4 {
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.brief-section p {
+    color: #475569;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 18px 20px;
+    }
+
+    .container {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .main-card {
+        padding: 22px;
+    }
+
+    .main-card h2 {
+        font-size: 25px;
+    }
+
+    textarea {
+        min-height: 170px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+.brief-section label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.brief-section input,
+.brief-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.brief-section input:focus,
+.brief-section textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}

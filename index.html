@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BriefReady - AI Project Brief Generator</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1>BriefReady</h1>
+            <p>Turn unclear ideas into clear project briefs.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <section class="main-card">
+
+            <h2>Let's make your project clear.</h2>
+
+            <p class="description">
+                Paste your project requirements below.
+            </p>
+
+            <!-- Project Input -->
+            <textarea
+                id="projectInput"
+                placeholder="Example: Build a website for college students to find internship opportunities..."
+                rows="8"
+            ></textarea>
+
+            <!-- Analyse Button -->
+            <button id="analyseBtn">
+                Analyse Requirements
+            </button>
+
+            <!-- AI Results -->
+            <div id="result" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript Connection -->
+    <script src="/script.js"></script>
+
+</body>
+</html>
